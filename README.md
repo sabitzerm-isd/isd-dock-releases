@@ -4,7 +4,9 @@ Fertige Fassungen von **ISD Dock**, dem Programm zum Installieren, Aktualisieren
 
 ## Installieren
 
-PowerShell öffnen und diese Zeile ausführen:
+**Setup-Programm:** [IsdDock-Setup.exe](https://github.com/sabitzerm-isd/isd-dock-releases/releases/latest/download/IsdDock-Setup.exe) laden und ausführen. Es installiert für den eigenen Benutzer nach `%LOCALAPPDATA%\Programs\ISD Dock`, ohne Administratorrechte. Das Programm ist nicht signiert; Windows zeigt beim ersten Start des Setups deshalb „Der Computer wurde durch Windows geschützt“ – dort „Weitere Informationen“ und „Trotzdem ausführen“ wählen.
+
+**Oder ohne Setup:** PowerShell öffnen und diese Zeile ausführen:
 
 ```powershell
 irm https://raw.githubusercontent.com/sabitzerm-isd/isd-dock-releases/main/install.ps1 | iex
