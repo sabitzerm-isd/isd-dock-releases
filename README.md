@@ -1,6 +1,6 @@
-# ISD Dock – Releases
+# HiCAD Consulting-Installer – Releases
 
-Fertige Fassungen von **ISD Dock**, dem Programm zum Installieren, Aktualisieren und Entfernen von HiCAD-Plugins und Consulting-Lösungen (ISD intern). Hier liegt nur das fertige Programm, kein Quelltext.
+Fertige Fassungen von **HiCAD Consulting-Installer** (bis 0.1.55: ISD Dock), dem Programm zum Installieren, Aktualisieren und Entfernen von HiCAD-Plugins und Consulting-Lösungen (ISD intern). Hier liegt nur das fertige Programm, kein Quelltext.
 
 ## Installieren
 
@@ -12,13 +12,13 @@ Fertige Fassungen von **ISD Dock**, dem Programm zum Installieren, Aktualisieren
 irm https://raw.githubusercontent.com/sabitzerm-isd/isd-dock-releases/main/install.ps1 | iex
 ```
 
-Das Skript lädt die neueste Fassung, entpackt sie nach `%LOCALAPPDATA%\Programs\ISD Dock`, legt eine Verknüpfung im Startmenü und auf dem Desktop an und startet ISD Dock. Administratorrechte sind dafür nicht nötig.
+Das Skript lädt die neueste Fassung, entpackt sie nach `%LOCALAPPDATA%\Programs\ISD Dock`, legt eine Verknüpfung im Startmenü und auf dem Desktop an und startet das Programm. Administratorrechte sind dafür nicht nötig.
 
 Voraussetzung: Windows 10 oder 11 (das .NET Framework 4.8 ist dort schon vorhanden).
 
 ## Aktualisieren
 
-ISD Dock sieht beim Start selbst nach, ob es hier eine neuere Fassung gibt, und bietet sie an. Von Hand: unten rechts im Programm der Wolken-Knopf.
+Das Programm sieht beim Start selbst nach, ob es hier eine neuere Fassung gibt, und bietet sie an. Von Hand: unten rechts im Programm der Wolken-Knopf.
 
 ## Rückmeldung
 
